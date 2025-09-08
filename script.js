@@ -472,11 +472,23 @@
       if (doScroll) scrollToCat(id);
     };
 
-    // init: by hash or first
-    cats.forEach(d => d.open = false);
-    const initId = (location.hash && cats.some(d => d.id === location.hash.slice(1)))
-      ? location.hash.slice(1) : cats[0]?.id;
-    if (initId) openOnly(initId, false);
+    // внутри sidebarAccordion()
+    const isDesktop = () => matchMedia('(min-width:960px)').matches;
+
+    cats.forEach(d => {
+      const sum = d.querySelector('summary');
+      on(sum, 'click', (e) => {
+        if (!isDesktop()) {
+          // Мобильный: позволяем нативному поведению <details>
+          return;
+        }
+        // Десктоп: держим «один открыт»
+        e.preventDefault();
+        openOnly(d.id, true);
+        history.replaceState(null, '', `#${d.id}`);
+      });
+    });
+
 
     // sidebar clicks
     on(side, 'click', (e) => {
@@ -721,6 +733,7 @@
     btn?.removeAttribute('disabled');
   }, { passive:false });
 })();
+
 
 
 
