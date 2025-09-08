@@ -1,0 +1,627 @@
+<!doctype html><html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c0f">
+  <meta name="color-scheme" content="dark light">
+  <meta name="format-detection" content="telephone=no, date=no, email=no, address=no">
+  <title>ШашлыкЛаб — меню и доставка</title>
+  <meta name="description" content="ШашлыкЛаб — сочный шашлык и люля на мангале. Заказ и доставка.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ШашлыкЛаб — меню и доставка">
+  <meta property="og:description" content="ШашлыкЛаб — сочный шашлык и люля на мангале. Заказ и доставка.">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="hdr">
+    <nav aria-label="Основная навигация">
+      <details id="mobile-menu">
+        <summary aria-label="Открыть меню"></summary>
+          <ul>
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#delivery">Доставка</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+      </details>
+    </nav>
+    
+
+
+  </div>
+</header>
+
+<section class="hero" aria-label="Заставка">
+  <div class="hero-inner">
+    <h1 class="type-hero">
+      <span class="type-metal" data-text="Шашлык ">Шашлык </span>
+      <span class="type-gold"  data-text="LAB">ЛАБ</span>
+    </h1>
+    <p class="lead">Мангал на огне. Свежие продукты. Быстрый заказ и доставка.</p>
+    <p class="hero-cta"><a href="#menu">Смотреть меню</a></p>
+  </div>
+</section>
+
+<main id="main">
+<section id="menu" class="menu" aria-label="Меню">
+  <div class="container">
+    <h2>Меню</h2>
+
+    <!-- Свинина -->
+    <details id="cat-svinina" open>
+      <summary>Шашлык из свинины</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/sv-koreyka.jpg" alt="Шашлык из свиной корейки" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Шашлык из свиной корейки</strong>
+            <span>400 р / 350 г</span>
+            <small>Свиная корейка, специи, лаваш, лук.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Шашлык из свиной корейки" data-price="400">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/sv-sheyka.jpg" alt="Шашлык из свиной шейки" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Шашлык из свиной шейки</strong>
+            <span>450 р / 300 г</span>
+            <small>Свиная шейка, лук, специи, лаваш.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Шашлык из свиной шейки" data-price="450">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/sv-rebra.jpg" alt="Шашлык из свиных рёбер" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Шашлык из свиных рёбер</strong>
+            <span>400 р / 350 г</span>
+            <small>Свиные рёбра, специи, лаваш, лук.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Шашлык из свиных рёбер" data-price="400">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Курица -->
+    <details id="cat-kurica">
+      <summary>Шашлык из курицы</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/kur-krylyshki.jpg" alt="Куриные крылышки на мангале" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Куриные крылышки</strong>
+            <span>250 р / 350 г</span>
+            <small>Крылышки, лук, специи, лаваш.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Куриные крылышки" data-price="250">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/kur-grudka.jpg" alt="Шашлык из филе куриной грудки" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Филе куриной грудки</strong>
+            <span>250 р / 250 г</span>
+            <small>Грудка, специи, лаваш.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Филе куриной грудки" data-price="250">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Баранина -->
+    <details id="cat-baranina">
+      <summary>Шашлык из баранины</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/bar-koreyka.jpg" alt="Шашлык из бараньей корейки" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Баранья корейка</strong>
+            <span>900 р / 350 г</span>
+            <small>Баранина, лаваш, лук.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Баранья корейка" data-price="900">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/bar-myakot.jpg" alt="Шашлык из бараньей мякоти" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Баранья мякоть</strong>
+            <span>900 р / 250 г</span>
+            <small>Баранья мякоть, лаваш, лук.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Баранья мякоть" data-price="900">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/bar-rebra.jpg" alt="Шашлык из бараньих рёбер" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Бараньи рёбра</strong>
+            <span>600 р / 300 г</span>
+            <small>Бараньи рёбра, лаваш, лук.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Бараньи рёбра" data-price="600">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Говядина -->
+    <details id="cat-govyadina">
+      <summary>Шашлык из говядины</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/gov-pechen.jpg" alt="Шашлык из говяжьей печени" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Говяжья печень</strong>
+            <span>300 р / 250 г</span>
+            <small>Печень, специи, лаваш, лук.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Говяжья печень" data-price="300">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/tel-myakot.jpg" alt="Шашлык из телячьей мякоти" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Телячья мякоть</strong>
+            <span>650 р / 250 г</span>
+            <small>Телятина, специи, лаваш, лук.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Телячья мякоть" data-price="650">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Люля -->
+    <details id="cat-lyulya">
+      <summary>Люля-кебаб</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/lyu-kur.jpg" alt="Люля-кебаб из курицы" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Люля-кебаб из курицы</strong>
+            <span>300 р / 200 г</span>
+            <small>Курица, лук, специи, лаваш.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Люля-кебаб из курицы" data-price="300">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/lyu-gov.jpg" alt="Люля-кебаб из говядины" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Люля-кебаб из говядины</strong>
+            <span>350 р / 200 г</span>
+            <small>Говядина, лук, специи, лаваш.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Люля-кебаб из говядины" data-price="350">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/lyu-bar.jpg" alt="Люля-кебаб из баранины" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Люля-кебаб из баранины</strong>
+            <span>400 р / 200 г</span>
+            <small>Баранина, специи, лаваш.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Люля-кебаб из баранины" data-price="400">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Сеты -->
+    <details id="cat-sety">
+      <summary>Сеты</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/set-1.jpg" alt="Сет №1 «Куриный взрыв»" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Сет №1 «Куриный взрыв»</strong>
+            <span>2299 р / 2000 г</span>
+            <small>Крылышки, шампиньоны, люля, соусы.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Сет №1 «Куриный взрыв»" data-price="2299">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/set-2.jpg" alt="Сет №2 «Свиное ассорти»" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Сет №2 «Свиное ассорти»</strong>
+            <span>— р / ~2000 г</span>
+            <small>Ассорти из свинины, картофель, соусы.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Сет №2 «Свиное ассорти»" data-price="">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Рыба -->
+    <details id="cat-ryba">
+      <summary>Рыба</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/ryba-dorado.jpg" alt="Шашлык из дорадо" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Шашлык из дорадо</strong>
+            <span>700 р / 350 г</span>
+            <small>Дорадо, лаваш, лимон.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Шашлык из дорадо" data-price="700">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Овощи -->
+    <details id="cat-ovoshi">
+      <summary>Овощи</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/ov-shamp.jpg" alt="Шампиньоны на мангале в фирменном соусе" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Шампиньоны в фирменном соусе</strong>
+            <span>250 р / 200 г</span>
+            <small>Шампиньоны, фирменный соус, лаваш, лук.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Шампиньоны в фирменном соусе" data-price="250">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/ov-ovoshi.jpg" alt="Овощи на мангале" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Овощи на мангале</strong>
+            <span>250 р / 200 г</span>
+            <small>Баклажан, перец, лук, цукини, лаваш.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Овощи на мангале" data-price="250">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/ov-kartofel-kurdyuk.jpg" alt="Картофель на мангале с курдюком" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Картофель на мангале с курдюком</strong>
+            <span>200 р / 300 г</span>
+            <small>Картофель, курдюк, зелень.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Картофель на мангале с курдюком" data-price="200">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Хлеб -->
+    <details id="cat-hleb">
+      <summary>Хлеб</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/hleb-lavash.jpg" alt="Лаваш армянский" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Лаваш армянский</strong>
+            <span>90 р / 150 г</span>
+            <small>Свежий тонкий лаваш.</small>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Лаваш армянский" data-price="0">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Соусы -->
+    <details id="cat-sousy">
+      <summary>Соусы</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/sous-syr.jpg" alt="Соус Сырный, 50 г" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Сырный</strong><span>50 р / 50 г</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Соус Сырный 50 г" data-price="50">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/sous-chesnok.jpg" alt="Соус Чесночный от шефа, 50 г" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Чесночный от шефа</strong><span>50 р / 50 г</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Соус Чесночный от шефа 50 г" data-price="50">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/sous-tomat.jpg" alt="Соус Томатный от шефа, 50 г" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Томатный от шефа</strong><span>50 р / 50 г</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Соус Томатный от шефа 50 г" data-price="50">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/sous-adjika-hot.jpg" alt="Аджика острая, 50 г" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Аджика острая</strong><span>70 р / 50 г</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Аджика острая 50 г" data-price="70">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/sous-adjika-classic.jpg" alt="Аджика классическая, 50 г" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Аджика классическая</strong><span>70 р / 50 г</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Аджика классическая 50 г" data-price="70">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/sous-combo-3.jpg" alt="Комбо из 3 соусов, 150 г" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Комбо из 3 соусов</strong><span>150 р / 150 г</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Комбо из 3 соусов 150 г" data-price="150">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/sous-combo-2-chef.jpg" alt="Комбо из 2 соусов от шефа, 100 г" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Комбо из 2 соусов от шефа</strong><span>100 р / 100 г</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Комбо из 2 соусов от шефа 100 г" data-price="100">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/sous-combo-2-gc.jpg" alt="Комбо 2: чесночный + сырный, 100 г" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t">
+            <strong>Комбо 2: чесночный + сырный</strong><span>100 р / 100 г</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Комбо 2: чесночный + сырный 100 г" data-price="100">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+
+    <!-- Напитки -->
+    <details id="cat-napitki">
+      <summary>Напитки</summary>
+      <ul class="list">
+        <li>
+          <figure class="ph">
+            <img src="images/natakhtari-grusha.jpg" alt="Натахтари Груша, 500 мл" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t"><strong>Натахтари Груша</strong><span>150 р / 500 мл</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Натахтари Груша 500 мл" data-price="150">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/natakhtari-cream.jpg" alt="Натахтари Крем-сливки, 500 мл" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t"><strong>Натахтари Крем-сливки</strong><span>150 р / 500 мл</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Натахтари Крем-сливки 500 мл" data-price="150">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/natakhtari-saperavi.jpg" alt="Натахтари Саперави, 500 мл" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t"><strong>Натахтари Саперави</strong><span>150 р / 500 мл</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Натахтари Саперави 500 мл" data-price="150">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/natakhtari-tarhun.jpg" alt="Натахтари Тархун, 500 мл" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t"><strong>Натахтари Тархун</strong><span>150 р / 500 мл</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Натахтари Тархун 500 мл" data-price="150">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/natakhtari-feijoa.jpg" alt="Натахтари Фейхоа, 500 мл" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t"><strong>Натахтари Фейхоа</strong><span>150 р / 500 мл</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Натахтари Фейхоа 500 мл" data-price="150">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/rich-cherry.jpg" alt="Rich Нектар Вишня, 200 мл (стекло)" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t"><strong>Rich Нектар Вишня</strong><span>120 р / 200 мл</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Rich Нектар Вишня 200 мл" data-price="120">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/rich-peach.jpg" alt="Rich Нектар Персик, 200 мл (стекло)" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t"><strong>Rich Нектар Персик</strong><span>120 р / 200 мл</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Rich Нектар Персик 200 мл" data-price="120">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/rich-orange.jpg" alt="Rich Нектар Апельсин, 200 мл (стекло)" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t"><strong>Rich Нектар Апельсин</strong><span>120 р / 200 мл</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Rich Нектар Апельсин 200 мл" data-price="120">Добавить в корзину</a></p>
+          </div>
+        </li>
+        <li>
+          <figure class="ph">
+            <img src="images/rich-apple.jpg" alt="Rich Сок Яблоко, 200 мл (стекло)" width="480" height="320" loading="lazy" decoding="async">
+          </figure>
+          <div class="t"><strong>Rich Сок Яблоко</strong><span>120 р / 200 мл</span>
+            <p class="buy"><a href="#cart" role="button" data-add data-name="Rich Сок Яблоко 200 мл" data-price="120">Добавить в корзину</a></p>
+          </div>
+        </li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+
+
+<aside id="cart-drawer" class="cart-drawer" role="dialog"
+       aria-modal="true" aria-labelledby="cart-title" hidden>
+  <header class="cart-drawer__header">
+    <h2 id="cart-title">Корзина</h2>
+  </header>
+
+  <div class="cart-drawer__body">
+    <table class="cart-table" role="presentation">
+      <thead>
+        <tr>
+          <th scope="col">Товар</th>
+          <th scope="col">Кол-во</th>
+          <th scope="col">Цена</th>
+          <th scope="col">Сумма</th>
+        </tr>
+      </thead>
+      <tbody id="cart-items">
+        <tr>
+          <td colspan="4"><em>Корзина пуста. Нажмите «Добавить в корзину» у нужных блюд.</em></td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="3" style="text-align:right;"><strong>Итого:</strong></td>
+          <td><strong><span id="cart-total">0</span> р</strong></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <details id="checkout">
+      <summary>Оформить заказ</summary>
+      <form class="order-form" method="post">
+        <div class="field-group">
+        <label for="phone">Телефон</label>
+        <input id="phone" name="phone" type="tel"
+       inputmode="numeric" autocomplete="tel"
+       placeholder="+7 (___) ___-__-__"
+       pattern="^\+7\s\(\d{3}\)\s\d{3}\-\d{2}\-\d{2}$"
+       data-phone-mask required>
+       <label for="order-address">Адрес доставки</label>
+        <input id="order-address"
+         name="address"
+         type="text"
+         autocomplete="street-address"
+         required>
+
+</div>
+
+
+        <div class="field-group">
+          <label for="comment">Комментарий к заказу</label><br>
+          <textarea id="comment" name="comment" rows="3" style="resize:none;"></textarea>
+        </div>
+
+        <button type="submit">Отправить</button>
+        <p class="status" aria-live="polite"></p>
+      </form>
+    </details>
+  </div>
+</aside>
+
+<!-- Полупрозрачный фон под выезжающей корзиной -->
+<div class="cart-backdrop" hidden></div>
+
+
+
+  <section id="delivery" class="section" aria-label="Доставка">
+    <div class="container">
+      <h2>Доставка</h2>
+      <p>Доставляем по городу, в среднем 30–45 минут. Самовывоз — бесплатно.</p>
+    </div>
+  </section>
+
+  <section id="about" class="section" aria-label="О нас">
+    <div class="container">
+      <h2>О нас</h2>
+      <p>Мангал на открытом огне, свежие продукты от локальных поставщиков, соусы по семейным рецептам.</p>
+    </div>
+  </section>
+
+<section id="contacts" class="section" aria-label="Контакты">
+  <div class="container">
+    <h2>Контакты</h2>
+    <address>
+      Адрес: г. Москва, Волжский бульвар, 51<br>
+      Тел.: <a href="tel:+7XXXXXXXXXX">+7 (XXX) XXX-XX-XX</a><br>
+      Время работы: ежедневно 10:00–23:00
+    </address>
+  </div>
+</section>
+
+</main>
+
+<button type="button"
+        class="cart-entry fab"
+        data-cart-toggle
+        aria-controls="cart-drawer"
+        aria-expanded="false"
+        aria-label="Открыть корзину"
+        hidden></button>
+
+
+<footer class="site-footer"><small>© 2025 ШашлыкЛаб</small></footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "ШашлыкЛаб",
+  "servesCuisine": ["Кавказская", "Шашлык", "Гриль"],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Москва",
+    "streetAddress": "Волжский бульвар, 51"
+  },
+  "telephone": "+7XXXXXXXXXX",
+  "hasMenu": "#menu",
+  "url": "/"
+}
+</script>
+
+</body>
+</html>
